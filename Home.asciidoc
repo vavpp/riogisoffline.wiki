@@ -1,0 +1,16 @@
+Welcome to the riogisoffline wiki!
+
+*Installation*
+The riogis plugin needs to install a depended library in order to work. One first install it will download the package azure-storage-blob, and install this in a subfolder of the plugin. QGIS wont accept this new environment before it has shut down and reopened. Sometimes its necesary to close and reopen QGIS 2 times in order for the plugin to work.
+We think its better for the plugin to handle the dependency instalation, then to let the user do this.
+
+
+*Usage*
+To be able to use this plugin one must first convert your organisation's pipeline database to a sqlite database. 
+the content of the data must have:
+VECTOR LINE:
+- Bestillinger (Orders)
+- Vannledning (Water pipe)
+- Avløpsledning (Sewage pipe)
+.. TODO 
+ 
